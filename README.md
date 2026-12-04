@@ -5,7 +5,7 @@
 <h1 align="center">NetTopology</h1>
 
 <p align="center">
-  <a href="https://github.com/Dorflex-DD/NetTopology-releases/releases/latest"><img src="https://img.shields.io/badge/vers%C3%A3o-v2.0.0-0B5CAD" alt="Versão v2.0.0"></a>
+  <a href="https://github.com/Dorflex-DD/NetTopology-releases/releases/latest"><img src="https://img.shields.io/badge/vers%C3%A3o-v2.0.1-0B5CAD" alt="Versão v2.0.1"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(x64)-0078D4" alt="Windows 10 e 11 x64">
   <img src="https://img.shields.io/badge/WinUI%203-.NET%2011%20Native%20AOT-512BD4" alt="WinUI 3 Native AOT">
   <img src="https://img.shields.io/badge/Motor-Rust%20Nativo-B7410E" alt="Motor em Rust">
@@ -128,7 +128,7 @@ Um **único executável portátil autossuficiente** (ou instalador .msi) trazend
 
 ## English
 
-**NetTopology (v2.0.0)** runs on **Windows 10 / 11 (x64)** using **WinUI 3 + .NET 11 Native AOT + a native Rust engine**, shipping all **three official visual styles in one self-contained executable** (**Modern Fluent 2 Dark/Light/System**, **Windows 7 Basic** with 10 frame colors, and **Windows 7 Classic**) with **100% bilingual Portuguese / English UI**, resilience & shortest-path topology analysis, interactive RJ45/SFP+ port inventory, 9 export formats (including native vector PDF, 1x/2x/3x PNG, SVG, Visio .vsdx, draw.io, Excel .xlsx, CSV, JSON, and .topologia), no separate .NET runtime required, and **ECDSA P-256** signed updates & rollback.
+**NetTopology (v2.0.1)** runs on **Windows 10 / 11 (x64)** using **WinUI 3 + .NET 11 Native AOT + a native Rust engine**, shipping all **three official visual styles in one self-contained executable** (**Modern Fluent 2 Dark/Light/System**, **Windows 7 Basic** with 10 frame colors, and **Windows 7 Classic**) with **100% bilingual Portuguese / English UI**, resilience & shortest-path topology analysis, interactive RJ45/SFP+ port inventory, 9 export formats (including native vector PDF, 1x/2x/3x PNG, SVG, Visio .vsdx, draw.io, Excel .xlsx, CSV, JSON, and .topologia), no separate .NET runtime required, and **ECDSA P-256** signed updates & rollback.
 
 ---
 
